@@ -29,7 +29,6 @@ const toolkit = [
     Icon: FiDatabase,
     tools: [
       { name: 'Laravel', Icon: SiLaravel, color: '#FF2D20' },
-      { name: 'Node.js', Icon: SiNodedotjs, color: '#5FA04E' },
       { name: 'PHP', Icon: SiPhp, color: '#777BB4' },
       { name: 'Python', Icon: SiPython, color: '#3776AB' },
       { name: 'MySQL', Icon: SiMysql, color: '#4479A1' },

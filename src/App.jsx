@@ -126,6 +126,38 @@ const credentials = [
     detail: 'Served as a practicum assistant for Object-Oriented Programming in the 2025/2026 even semester, supporting students and helping deliver lab sessions.',
     image: '/images/certificates/AC3.jpeg',
   },
+  {
+    title: 'Committee Member – SATU NADI',
+    issuer: 'Komunitas Teknik Care · Universitas Negeri Malang',
+    date: '28 Nov 2026',
+    type: 'Achievements',
+    detail: 'Served as a committee member for SATU NADI (Siaga, Tanggap, Nyawa Dilindungi), themed "Satu Hati, Satu Aksi, Sejuta Arti".',
+    image: '/images/certificates/AC5.jpg',
+  },
+  {
+    title: 'Participant – SATU NADI',
+    issuer: 'Komunitas Teknik Care · Universitas Negeri Malang',
+    date: '28 Nov 2026',
+    type: 'Courses',
+    detail: 'Participated in SATU NADI (Siaga, Tanggap, Nyawa Dilindungi), themed "Satu Hati, Satu Aksi, Sejuta Arti".',
+    image: '/images/certificates/AC4.jpg',
+  },
+  {
+    title: 'Committee Member – SEHATI',
+    issuer: 'Komunitas Teknik Care · BEM Faculty of Engineering, UM',
+    date: '1 Nov 2026',
+    type: 'Achievements',
+    detail: 'Served as a committee member for SEHATI (Senja Sehat, Kreatif, dan Mandiri), themed "Pulihkan Rasa, Wujudkan Kasih".',
+    image: '/images/certificates/AC6.png',
+  },
+  {
+    title: 'Participant – Web Development Competition UINIC 8.0',
+    issuer: 'HMPS Informatika · UIN Sunan Kalijaga',
+    date: 'Nov 2026',
+    type: 'Achievements',
+    detail: 'Competed with team "inilah 4 trio" in the UINIC 8.0 Web Development Competition, themed "Engineering Interconnected Web Solutions to Empower Digital Ecosystems".',
+    image: '/images/certificates/AC6.jpg',
+  },
 
   // COURSES
   {
@@ -168,6 +200,38 @@ const credentials = [
     detail: 'Successfully completed the IT Essentials 8 learning program through Cisco Networking Academy.',
     image: '/images/certificates/C5.jpeg',
   },
+  {
+    title: 'Software Guest Lecture – Toyota Indonesia Digital Innovation Challenge',
+    issuer: 'PT Toyota Motor Manufacturing Indonesia · Institut Teknologi Sepuluh Nopember',
+    date: '17 Nov 2026',
+    type: 'Courses',
+    detail: 'Attended and participated in the Software Guest Lecture of the Toyota Indonesia Digital Innovation Challenge program.',
+    image: '/images/certificates/Toyota.png',
+  },
+  {
+    title: 'Guest Lecture – Master the Skills, Map the Global Network',
+    issuer: 'HMD Teknik Elektro dan Informatika · Universitas Negeri Malang',
+    date: '6 May 2026',
+    type: 'Courses',
+    detail: 'Participated in a guest lecture themed "Master the Skills, Map the Global Network".',
+    image: '/images/certificates/C6.jpeg',
+  },
+  {
+    title: 'E-TALKS 2025',
+    issuer: 'HMD Teknik Elektro dan Informatika · Universitas Negeri Malang',
+    date: '11 Oct 2025',
+    type: 'Courses',
+    detail: 'Participated in E-TALKS 2025, themed "Unleash Your Potential, Build Your Network, Conquer the Industry".',
+    image: '/images/certificates/C7.jpeg',
+  },
+  {
+    title: 'Character Building – Building Blocks of Leadership',
+    issuer: 'Faculty of Engineering · Universitas Negeri Malang',
+    date: '7 Sep 2024',
+    type: 'Courses',
+    detail: 'Participated in the Faculty of Engineering Character Building program, themed "Building Blocks of Leadership".',
+    image: '/images/certificates/C8.jpeg',
+  },
 
   // CERTIFICATIONS
   {
@@ -180,15 +244,73 @@ const credentials = [
   },
 ];
 
-const categories = [
-  'All',
-  'Certifications',
-  'Awards',
-  'Achievements',
-  'Courses',
+// Mentorship Pemrograman Web: gambar di public/images/Mentorship/
+const mentorshipWeb = [
+  ["Ilhamadina", "A landing page for a chicken farming partnership, with a scroll-based story and partner sign-up."],
+  ["D'Borah Salon & Wedding", "A salon and wedding website featuring services, schedule checking, and easy reservations."],
+  ["Warung Masakan Jawa", "A Javanese food ordering site with pickup orders and budget-based menu suggestions."],
+  ["Gudang Rental Mobil", "A car rental website for Lamongan with a car catalog and contact access."],
+  ["Rahmat Tailor", "A tailoring service website with online orders, measurement booking, and order tracking."],
+  ["Little Candy Studio", "An online shop for handmade chenille flower gifts, with custom orders and order tracking."],
+  ["Snack.Snackin", "A mobile-first snack ordering app with menu categories, a cart, and transaction history."],
+  ["Softie's", "A cookie and brownie ordering website with category filters and a cart."],
+  ["Blue House Kost", "A women's boarding house website showing room availability and location."],
+  ["Bakul Ketan Premium", "A sticky rice ordering website with outlet and food truck pickup and order tracking."],
+  ["Aramysta Salon", "A makeup artist portfolio website with collections, services, reviews, and an admin panel."],
+  ["Dinezy", "A QR table-ordering platform for cafes and restaurants with QRIS and cash payments."],
+  ["FZM", "A creative service website with a portfolio, schedule checking, and booking."],
+  ["Pooja Cool Prima", "An AC service website with online booking, pricing, and order status checking."],
+  ["Tirta Dua Putri", "A water refill depot website with product ordering through WhatsApp."],
+  ["Tiga Ibu", "A home-cooked food pre-order website with menu search and delivery scheduling."],
+].map(([title, detail], i) => ({
+  title,
+  detail,
+  course: 'web',
+  issuer: 'Web Programming · Universitas Negeri Malang',
+  date: '2026',
+  type: 'Mentorship',
+  image: `/images/Mentorship/K${i + 1}.png`,
+}));
+
+const mentorshipPBO = [
+  [1, 'Infinity Lighting Store', 'A daily sales database system for a lighting store, with product and stock management and analysis of the most profitable items.'],
+  [2, 'PlayStation Rental', 'A rental management app with console availability, customer data, rentals, and transactions.'],
+  [3, 'Smartphone & Laptop Service', 'A service center app for customers, spare parts, repair intake, payments, and progress tracking.'],
+  [4, 'SMP Tegalsiwalan 2 Library', 'A book lending system for students, built with Java and SQL.'],
+  [5, 'Study Progress Tracker', 'An app for managing courses, assignments, deadlines, and study progress.'],
+  [6, 'MedStock System', 'A medicine stock monitoring app for a hospital pharmacy.'],
+  [7, 'YoungMart Cashier', 'A cashier application with product management, built with Java and MySQL.'],
+  [9, 'Computer Lab Inventory', 'An inventory system for managing computer lab items and transactions at a vocational high school.'],
+  [10, 'BNA Academy', 'A tutoring management system for schedules, attendance, and student data.'],
+  [11, 'Laundry Management', 'A laundry app with queue numbers and order status tracking.'],
+  [12, 'GrosirKu – Toko Mitra', 'A grocery wholesale system with a product catalog, cart, invoices, and order history.'],
+  
+].map(([n, title, detail]) => ({
+  title,
+  detail,
+  course: 'pbo',
+  issuer: 'Object-Oriented Programming · Universitas Negeri Malang',
+  date: '2025',
+  type: 'Mentorship',
+  image: `/images/Mentorship/PBO/K${n}.png`,
+}));
+
+const Mentorship = [...mentorshipWeb, ...mentorshipPBO];
+
+const courses = [
+  { id: 'web', label: 'Web Programming' },
+  { id: 'pbo', label: 'Object-Oriented Programming' },
+];
+
+const categories = ['All', 'Certifications', 'Awards', 'Achievements', 'Courses'];
+
+const projectTabs = [
+  { id: 'mine', label: 'My Projects' },
+  { id: 'mentorship', label: 'Mentorship' },
 ];
 
 const INITIAL_PROJECTS = 3;     // jumlah project yang tampil di awal
+const INITIAL_MENTORSHIP = 8;   // jumlah project mentorship yang tampil di awal
 const INITIAL_CREDENTIALS = 8;  // jumlah sertifikat yang tampil di awal
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -211,7 +333,10 @@ function App() {
   const [activeCategory, setActiveCategory] = useState('All');
   const [selectedCredential, setSelectedCredential] = useState(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [projectTab, setProjectTab] = useState('mine');
+  const [course, setCourse] = useState('web');
   const [showAllProjects, setShowAllProjects] = useState(false);
+  const [showAllMentorship, setShowAllMentorship] = useState(false);
   const [showAllCredentials, setShowAllCredentials] = useState(false);
 
   const visibleCredentials = activeCategory === 'All'
@@ -219,6 +344,8 @@ function App() {
     : credentials.filter((item) => item.type === activeCategory);
 
   const shownProjects = showAllProjects ? projects : projects.slice(0, INITIAL_PROJECTS);
+  const courseItems = Mentorship.filter((item) => item.course === course);
+  const shownMentorship = showAllMentorship ? courseItems : courseItems.slice(0, INITIAL_MENTORSHIP);
   const shownCredentials = showAllCredentials
     ? visibleCredentials
     : visibleCredentials.slice(0, INITIAL_CREDENTIALS);
@@ -335,10 +462,9 @@ function App() {
         <section id="home" className="hero section-pad">
           <div className="container hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow"><span className="status-dot"></span> PERSONAL PORTFOLIO</p>
               <h1>Hii!<br />I'm <span className="text-accent">Angelina</span></h1>
               <p className="hero-description">
-                 <strong>Angelina</strong> — an informatics student exploring web development,
+                <strong>Angelina</strong> — an informatics student exploring web development,
                 backend systems, and the ideas that turn into useful digital products.
               </p>
               <div className="hero-actions">
@@ -346,8 +472,8 @@ function App() {
                 <a className="button button-outline" href="#about">More about me <ArrowUpRight /></a>
               </div>
               <div className="hero-meta">
-                <div><strong>Web</strong><span>Development</span></div>
-                <div><strong>Backend</strong><span>In progress</span></div>
+                <div><strong>{pad(projects.length)}</strong><span>Projects</span></div>
+                <div><strong>{Mentorship.length}</strong><span>Mentored Projects</span></div>
                 <div><strong>Always</strong><span>Learning</span></div>
               </div>
             </div>
@@ -360,10 +486,7 @@ function App() {
 
         <section id="about" className="about-section section-pad">
           <div className="container">
-            <SectionHeading
-              eyebrow="ABOUT ME"
-              title={<>Learn. Build. <span className="text-accent">Share.</span></>}
-            />
+            <SectionHeading title={<>Learn. Build. <span className="text-accent">Share.</span></>} />
             <div className="about-grid">
               <div className="about-story">
                 <p className="large-copy">
@@ -396,39 +519,101 @@ function App() {
         <section id="works" className="works-section section-pad">
           <div className="container">
             <div className="section-topline">
-              <SectionHeading eyebrow="SELECTED PROJECT" title={<>Ideas made <span className="text-accent">tangible.</span></>} description="A selection of projects, experiments, and concepts I have worked on or explored." />
-              <span className="section-count">{pad(projects.length)} / PROJECTS</span>
+              <SectionHeading title={<>Ideas made <span className="text-accent">tangible.</span></>} description="From projects I've built to those I've mentored, each one turns a real need into something people can use. Explore my own work, or see what my mentees have created." />
+              <span className="section-count">{pad(projectTab === 'mine' ? projects.length : Mentorship.length)} / PROJECTS</span>
             </div>
-            <div className="projects-grid">
-              {shownProjects.map((project, index) => (
-                <article
-                  className={`project-card${index >= INITIAL_PROJECTS ? ' card-enter' : ''}`}
-                  key={project.number}
-                >
-                  <div className={`project-art ${project.tone} ${project.image ? 'project-art-has-image' : ''}`}>
-                    {project.image ? <img className="project-image" src={project.image} alt={`${project.title} preview`} /> : <><span className="project-number">{project.number}</span><span className="project-art-title">{project.title}</span><span className="project-art-caption">{project.category}</span><span className="project-art-mark">↗</span></>}
-                  </div>
-                  <div className="project-content">
-                    <div className="project-title-row"><h3>{project.title}</h3><span className="project-category">{project.category}</span></div>
-                    <p>{project.description}</p>
-                    <div className="tag-list">{project.stack.map((tech) => <span key={tech}>{tech}</span>)}</div>
-                    {(project.liveUrl || project.repoUrl) && <div className="project-links">{project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Live demo ↗</a>}{project.repoUrl && <a href={project.repoUrl} target="_blank" rel="noreferrer">Source code ↗</a>}</div>}
-                  </div>
-                </article>
+            <div className="credential-filters" role="group" aria-label="Filter projects">
+              {projectTabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  className={`filter-button ${projectTab === tab.id ? 'filter-active' : ''}`}
+                  type="button"
+                  onClick={() => setProjectTab(tab.id)}
+                >{tab.label}</button>
               ))}
             </div>
-            {projects.length > INITIAL_PROJECTS && (
-              <div className="show-more-wrap">
-                {showAllProjects ? (
-                  <button className="button button-outline" type="button" onClick={() => collapseSection('works', setShowAllProjects)}>
-                    Show less ↑
-                  </button>
-                ) : (
-                  <button className="button button-outline" type="button" onClick={() => setShowAllProjects(true)}>
-                    Show more ({projects.length - INITIAL_PROJECTS} more) ↓
-                  </button>
+
+            {projectTab === 'mine' ? (
+              <>
+                <div className="projects-grid">
+                  {shownProjects.map((project, index) => (
+                    <article
+                      className={`project-card${index >= INITIAL_PROJECTS ? ' card-enter' : ''}`}
+                      key={project.number}
+                    >
+                      <div className={`project-art ${project.tone} ${project.image ? 'project-art-has-image' : ''}`}>
+                        {project.image ? <img className="project-image" src={project.image} alt={`${project.title} preview`} /> : <><span className="project-number">{project.number}</span><span className="project-art-title">{project.title}</span><span className="project-art-caption">{project.category}</span><span className="project-art-mark">↗</span></>}
+                      </div>
+                      <div className="project-content">
+                        <div className="project-title-row"><h3>{project.title}</h3><span className="project-category">{project.category}</span></div>
+                        <p>{project.description}</p>
+                        <div className="tag-list">{project.stack.map((tech) => <span key={tech}>{tech}</span>)}</div>
+                        {(project.liveUrl || project.repoUrl) && <div className="project-links">{project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noreferrer">Live demo ↗</a>}{project.repoUrl && <a href={project.repoUrl} target="_blank" rel="noreferrer">Source code ↗</a>}</div>}
+                      </div>
+                    </article>
+                  ))}
+                </div>
+                {projects.length > INITIAL_PROJECTS && (
+                  <div className="show-more-wrap">
+                    {showAllProjects ? (
+                      <button className="button button-outline" type="button" onClick={() => collapseSection('works', setShowAllProjects)}>
+                        Show less ↑
+                      </button>
+                    ) : (
+                      <button className="button button-outline" type="button" onClick={() => setShowAllProjects(true)}>
+                        Show more ({projects.length - INITIAL_PROJECTS} more) ↓
+                      </button>
+                    )}
+                  </div>
                 )}
-              </div>
+              </>
+            ) : (
+              <>
+                <div className="credential-filters" role="group" aria-label="Filter by course">
+                  {courses.map((c) => (
+                    <button
+                      key={c.id}
+                      type="button"
+                      className={`filter-button ${course === c.id ? 'filter-active' : ''}`}
+                      onClick={() => { setCourse(c.id); setShowAllMentorship(false); }}
+                    >{c.label} ({Mentorship.filter((item) => item.course === c.id).length})</button>
+                  ))}
+                </div>
+                <div className="credentials-grid">
+                  {shownMentorship.map((item) => (
+                    <button
+                      className="credential-card"
+                      key={item.image}
+                      type="button"
+                      onClick={() => setSelectedCredential(item)}
+                    >
+                      <div className="certificate-preview certificate-has-image">
+                        <img className="certificate-image" src={item.image} alt={item.title} />
+                        <span className="credential-open">View ↗</span>
+                      </div>
+                      <div className="credential-info">
+                        <span className="credential-type">{item.type}</span>
+                        <h3>{item.title}</h3>
+                        <p>{item.issuer}</p>
+                        <span className="credential-date">{item.date}</span>
+                      </div>
+                    </button>
+                  ))}
+                </div>
+                {courseItems.length > INITIAL_MENTORSHIP && (
+                  <div className="show-more-wrap">
+                    {showAllMentorship ? (
+                      <button className="button button-outline" type="button" onClick={() => collapseSection('works', setShowAllMentorship)}>
+                        Show less ↑
+                      </button>
+                    ) : (
+                      <button className="button button-outline" type="button" onClick={() => setShowAllMentorship(true)}>
+                        Show more ({courseItems.length - INITIAL_MENTORSHIP} more) ↓
+                      </button>
+                    )}
+                  </div>
+                )}
+              </>
             )}
           </div>
         </section>
@@ -436,7 +621,7 @@ function App() {
         <section id="credentials" className="credentials-section section-pad">
           <div className="container">
             <div className="section-topline credentials-topline">
-              <SectionHeading eyebrow="MILESTONES & LEARNING" title={<>Proof of <span className="text-accent">progress.</span></>} description="Certificates, courses, awards, and achievements gathered along the way." />
+              <SectionHeading title={<>Proof of <span className="text-accent">progress.</span></>} description="Certificates, courses, awards, and achievements gathered along the way." />
               <span className="section-count">{pad(credentials.length)} / CREDENTIALS</span>
             </div>
             <div className="credential-filters" role="group" aria-label="Filter credentials">
@@ -502,7 +687,7 @@ function App() {
             </div>
             <div className="contact-actions">
               <a className="button button-light" href="https://wa.me/6282249038679">Send me <ArrowUpRight /></a>
-              <p>Send me this email with your active address.</p>
+              <p>Contact me if you interest.</p>
               <div className="social-links">
                 <a href="https://github.com/anglynxc" target="_blank" rel="noreferrer">GitHub <ArrowUpRight /></a>
                 <a href="https://www.linkedin.com/in/angelina-christiani-sihotang-60a5ab3b2" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight /></a>

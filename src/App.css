@@ -284,3 +284,50 @@ button.button { font-family:var(--sans); cursor:pointer; }
   from { opacity:0; transform:translateY(24px); }
   to   { opacity:1; transform:none; }
 }
+/* Kartu: isi penuh, mulai dari atas, kelebihan bawah dipotong */
+.certificate-image[src^="/images/Mentorship/"] {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+  padding: 0 !important;
+}
+
+/* Popup: dibuat lebar untuk screenshot Mentorship */
+.credential-modal:has(img[src^="/images/Mentorship/"]) {
+  display: block !important;
+  width: min(600px, 80vw) !important;
+  max-width: 94vw !important;
+  max-height: 90vh !important;
+  overflow-y: auto !important;
+}
+
+.modal-certificate:has(img[src^="/images/Mentorship/"]) {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+}
+
+.modal-certificate-image[src^="/images/Mentorship/"] {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+}
+.modal-backdrop {
+  z-index: 9999 !important;
+}
+/* Gambar tidak ikut menentukan tinggi kartu */
+.certificate-preview.certificate-has-image .certificate-image {
+  position: absolute;
+  inset: 0;
+}
+
+@media (min-width: 701px) {
+  .hero { padding-top: 115px; }
+}
+#works .credential-filters {
+  justify-content: center;
+}
